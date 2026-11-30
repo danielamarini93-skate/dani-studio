@@ -133,6 +133,7 @@ push/pull, default branch.
 - Likes video in heroes when the subject is physical and visual.
 - **Graphic marks must look handmade** (graffiti, marker, brush made from real strokes), never geometric code-drawn lines or bars; likes photos faded into section backgrounds.
 - **No repetition, no filler.** Every word must help the user or SEO; say each fact once per screen (e.g. the address or "WhatsApp" icon + word twice). Cut labels that add nothing.
+- **Readability beats SEO in headings.** H1s are written for people, in plain words; a non-optimised H1 is a choice, not an error. Keywords go in the meta title, URL and first line instead. Name places now and then, never on every page. (Dani, 30 Nov 2026)
 - (Still to capture: reference sites and styles I dislike.)
 
 ## Check the skills first (every chat, every project)
