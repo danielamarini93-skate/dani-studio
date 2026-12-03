@@ -62,6 +62,17 @@ Run the chosen audit skills. Save one summary to
 `docs/design-thinking/audit.md`: top issues ranked by impact, each labelled
 *observed / data / recommendation*. Link the full skill reports.
 
+### Client brand facts (when the client has a site or brand)
+Use **Hallmark's brand-truth step** (`hallmark/references/brand-truth.md`):
+it fetches the client's site and its stylesheets and pulls out the real
+brand colours and fonts, never from memory. Save the result to
+`docs/design-thinking/brand-facts.md` and use it for the concept.
+
+### Reference sites (on request)
+For sites or screenshots Dani names as references, note per site: type,
+colour, layout shape, hero, details, what to borrow and what to avoid.
+Save to `docs/design-thinking/references.md`.
+
 ### Competitor analysis (if chosen)
 For each competitor: positioning line, audience, primary call to action,
 navigation, standout patterns, weaknesses, trust signals, pricing visibility.
@@ -112,6 +123,12 @@ the *idea*: structure, hierarchy, key content and the main call to action.
 - Mobile first; real or realistic content (no lorem ipsum where it matters).
 - Publish it as an **artifact** (load `artifact-design` first) and save the
   source in `docs/design-thinking/concept/`.
+- Build it with **Hallmark** (`/hallmark <prompt>`), feeding it the brief,
+  strategy and research, and Dani's visual taste from dani-studio. If the
+  project has a `DESIGN.md` or a design system, Hallmark follows it.
+  Hallmark keeps its own log in `.hallmark/` so later pages don't repeat
+  shapes; commit that folder.
+- Before handing over, run Hallmark's slop check (`sloplint`) and fix fails.
 - It's a concept, not the final design: that's `/design-build`.
 
 ## 4. Check and hand over

@@ -153,6 +153,9 @@ Before starting any piece of work (in Claude Code and in Claude chat), look at t
   replacement: e.g. `grill-me` to stress-test a brief, `information-architecture` for the page map,
   `design-tokens` in design build. Don't run `design-flow` or `design-brief` instead of `/design-thinking`.
   Save their outputs in `docs/design-*`, not `.design/`.
+- **Hallmark** is used inside my stages: brand facts and the quick HTML
+  concept in `/design-thinking`, audit in `/design-review`. `unslop` stays
+  the polish pass in `/design-build`. Its optional edit hook is not installed.
 - **Visual skills:** `canvas-design` (posters, static art as PNG/PDF) and `graphic-designer` (composition,
   hierarchy, typography) support branding and social work.
 - When a skill clashes with these working agreements, these win.
@@ -162,6 +165,19 @@ Before starting any piece of work (in Claude Code and in Claude chat), look at t
 Some skills (claude-seo in particular) expect to live in `~/.claude/`.
 In a cloud session, before using them, run
 `bash <path-to-dani-studio>/scripts/install-local.sh` once to link them there.
+
+## 21st.dev components (connector)
+
+The `21st-ui` skill needs the 21st MCP server in the project:
+- **Client repo, first time:** copy `templates/21st.mcp.json` from dani-studio
+  to the repo root as `.mcp.json` (merge if one exists), commit it, then start
+  a new session so it loads.
+- **Cloud:** the key is saved on the cloud environment and added to requests
+  to 21st.dev automatically; the file only holds a placeholder. Never put the
+  real key in a file or the chat.
+- **Dani's computer:** the key lives in the `API_KEY_21ST` environment variable.
+- Searching and copying components is free; generating new UI needs paid
+  21st AI credits, so ask Dani before generating.
 
 ## Keeping this memory up to date
 

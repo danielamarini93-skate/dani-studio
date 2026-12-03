@@ -115,3 +115,21 @@ it from its source repo, review the changes, and update the commit above.
   coded projects. KokonutUI Pro (paid) is not set up.
 - Not installed: the repos' internal developer skills (bklit `.agents/`,
   kokonutui `.agents/`, which are copies of Vercel skills already here).
+
+## Hallmark and 21st (added 2026-12-03)
+
+| Skill folder | Source | Commit | Licence |
+|---|---|---|---|
+| hallmark | github.com/nutlope/hallmark (skills/hallmark) | 04977e1 | MIT |
+| 21st-ui | github.com/21st-dev/magic-mcp (skills/21st-ui) | 6b5299e | ISC |
+
+- **hallmark** (v2) builds pages that look designed, audits code against
+  AI-slop patterns, redesigns, and captures a real brand's colours and fonts
+  from its site ("brand truth"). Its scripts fetch free photos from
+  Wikimedia and fonts from Google Fonts / Fontshare; image generation is
+  optional and needs a Together AI key. It keeps a log in `.hallmark/` in
+  each project. Its optional edit hook (`scripts/install-hook.mjs`) was
+  **not** installed.
+- **21st-ui** drives the 21st MCP server (`https://21st.dev/api/mcp`, key in
+  the `x-api-key` header). Config template: `templates/21st.mcp.json`. Search
+  and component code are free with a key; generation needs paid 21st AI.
